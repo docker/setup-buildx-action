@@ -51,6 +51,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@actions/core@npm:3.0.1, @actions/core@npm:^3.0.1":
+  version: 3.0.1
+  resolution: "@actions/core@npm:3.0.1"
+  dependencies:
+    "@actions/exec": "npm:^3.0.0"
+    "@actions/http-client": "npm:^4.0.0"
+  checksum: 10/e1295f6b81299cc5655ea571e7b3eea02889fdc479e71c783ad9ca48432c613f52a1fd01fecc973a64488b053083ea925a0d23ac7af0bcd8462afc4f4371918b
+  languageName: node
+  linkType: hard
+
 "@actions/core@npm:^3.0.0":
   version: 3.0.0
   resolution: "@actions/core@npm:3.0.0"
@@ -58,16 +68,6 @@ __metadata:
     "@actions/exec": "npm:^3.0.0"
     "@actions/http-client": "npm:^4.0.0"
   checksum: 10/fddeebfaf6dfd199d9267a33a97d57e2f7afed7605a54e4a3c35a5a1455a5a8f29f1837bf6ac1711b223a457ba15339189f344c57629c52dbf3a216e96c728d6
-  languageName: node
-  linkType: hard
-
-"@actions/core@npm:^3.0.1":
-  version: 3.0.1
-  resolution: "@actions/core@npm:3.0.1"
-  dependencies:
-    "@actions/exec": "npm:^3.0.0"
-    "@actions/http-client": "npm:^4.0.0"
-  checksum: 10/e1295f6b81299cc5655ea571e7b3eea02889fdc479e71c783ad9ca48432c613f52a1fd01fecc973a64488b053083ea925a0d23ac7af0bcd8462afc4f4371918b
   languageName: node
   linkType: hard
 
@@ -448,7 +448,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@docker/actions-toolkit@npm:^0.100.0":
+"@docker/actions-toolkit@npm:0.100.0":
   version: 0.100.0
   resolution: "@docker/actions-toolkit@npm:0.100.0"
   dependencies:
@@ -713,7 +713,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@eslint/js@npm:^10.0.1":
+"@eslint/js@npm:10.0.1":
   version: 10.0.1
   resolution: "@eslint/js@npm:10.0.1"
   peerDependencies:
@@ -1598,7 +1598,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/js-yaml@npm:^4.0.9":
+"@types/js-yaml@npm:4.0.9":
   version: 4.0.9
   resolution: "@types/js-yaml@npm:4.0.9"
   checksum: 10/a0ce595db8a987904badd21fc50f9f444cb73069f4b95a76cc222e0a17b3ff180669059c763ec314bc4c3ce284379177a9da80e83c5f650c6c1310cafbfaa8e6
@@ -1612,7 +1612,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:^24.19.5":
+"@types/node@npm:24.19.5":
   version: 24.19.5
   resolution: "@types/node@npm:24.19.5"
   dependencies:
@@ -1621,7 +1621,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@typescript-eslint/eslint-plugin@npm:^8.75.0":
+"@typescript-eslint/eslint-plugin@npm:8.75.0":
   version: 8.75.0
   resolution: "@typescript-eslint/eslint-plugin@npm:8.75.0"
   dependencies:
@@ -1641,7 +1641,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@typescript-eslint/parser@npm:^8.75.0":
+"@typescript-eslint/parser@npm:8.75.0":
   version: 8.75.0
   resolution: "@typescript-eslint/parser@npm:8.75.0"
   dependencies:
@@ -1782,7 +1782,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vitest/coverage-v8@npm:^5.1.2":
+"@vitest/coverage-v8@npm:5.1.2":
   version: 5.1.2
   resolution: "@vitest/coverage-v8@npm:5.1.2"
   dependencies:
@@ -1804,7 +1804,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vitest/eslint-plugin@npm:^1.6.28":
+"@vitest/eslint-plugin@npm:1.6.28":
   version: 1.6.28
   resolution: "@vitest/eslint-plugin@npm:1.6.28"
   dependencies:
@@ -2615,26 +2615,26 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "docker-setup-buildx@workspace:."
   dependencies:
-    "@actions/core": "npm:^3.0.1"
-    "@docker/actions-toolkit": "npm:^0.100.0"
-    "@eslint/js": "npm:^10.0.1"
-    "@types/js-yaml": "npm:^4.0.9"
-    "@types/node": "npm:^24.19.5"
-    "@typescript-eslint/eslint-plugin": "npm:^8.75.0"
-    "@typescript-eslint/parser": "npm:^8.75.0"
-    "@vitest/coverage-v8": "npm:^5.1.2"
-    "@vitest/eslint-plugin": "npm:^1.6.28"
-    esbuild: "npm:^0.28.2"
-    eslint: "npm:^10.17.0"
-    eslint-config-prettier: "npm:^10.2.0"
-    eslint-plugin-prettier: "npm:^5.5.7"
-    generate-license-file: "npm:^4.2.5"
-    globals: "npm:^17.15.0"
-    js-yaml: "npm:^5.4.2"
-    prettier: "npm:^3.10.3"
-    typescript: "npm:~6.0.3"
-    vite: "npm:^8.4.3"
-    vitest: "npm:^5.1.2"
+    "@actions/core": "npm:3.0.1"
+    "@docker/actions-toolkit": "npm:0.100.0"
+    "@eslint/js": "npm:10.0.1"
+    "@types/js-yaml": "npm:4.0.9"
+    "@types/node": "npm:24.19.5"
+    "@typescript-eslint/eslint-plugin": "npm:8.75.0"
+    "@typescript-eslint/parser": "npm:8.75.0"
+    "@vitest/coverage-v8": "npm:5.1.2"
+    "@vitest/eslint-plugin": "npm:1.6.28"
+    esbuild: "npm:0.28.2"
+    eslint: "npm:10.17.0"
+    eslint-config-prettier: "npm:10.2.0"
+    eslint-plugin-prettier: "npm:5.5.7"
+    generate-license-file: "npm:4.2.5"
+    globals: "npm:17.15.0"
+    js-yaml: "npm:5.4.2"
+    prettier: "npm:3.10.3"
+    typescript: "npm:6.0.3"
+    vite: "npm:8.4.3"
+    vitest: "npm:5.1.2"
   languageName: unknown
   linkType: soft
 
@@ -2720,7 +2720,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"esbuild@npm:^0.28.2":
+"esbuild@npm:0.28.2":
   version: 0.28.2
   resolution: "esbuild@npm:0.28.2"
   dependencies:
@@ -2816,7 +2816,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-config-prettier@npm:^10.2.0":
+"eslint-config-prettier@npm:10.2.0":
   version: 10.2.0
   resolution: "eslint-config-prettier@npm:10.2.0"
   peerDependencies:
@@ -2827,7 +2827,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-prettier@npm:^5.5.7":
+"eslint-plugin-prettier@npm:5.5.7":
   version: 5.5.7
   resolution: "eslint-plugin-prettier@npm:5.5.7"
   dependencies:
@@ -2871,7 +2871,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint@npm:^10.17.0":
+"eslint@npm:10.17.0":
   version: 10.17.0
   resolution: "eslint@npm:10.17.0"
   dependencies:
@@ -3166,7 +3166,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"generate-license-file@npm:^4.2.5":
+"generate-license-file@npm:4.2.5":
   version: 4.2.5
   resolution: "generate-license-file@npm:4.2.5"
   dependencies:
@@ -3232,7 +3232,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"globals@npm:^17.15.0":
+"globals@npm:17.15.0":
   version: 17.15.0
   resolution: "globals@npm:17.15.0"
   checksum: 10/0051f5dfa091565380670fe3654eb062cc98b2db78855587d92489c9693d4b71fab107d26bee3951fffa65551d6afccfe16f8e66cd2859f05d813840c1dfbc07
@@ -3593,6 +3593,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"js-yaml@npm:5.4.2":
+  version: 5.4.2
+  resolution: "js-yaml@npm:5.4.2"
+  dependencies:
+    argparse: "npm:^2.0.1"
+  bin:
+    js-yaml: bin/js-yaml.mjs
+  checksum: 10/f2461abd1d6268fb226733f0a0e0aa48004bb824116e3dfa75f1a1279001936343b672066dfecdb852ac3ca883452706c383a760aa90430cb68ba395aa2cbc84
+  languageName: node
+  linkType: hard
+
 "js-yaml@npm:^5.4.1":
   version: 5.4.1
   resolution: "js-yaml@npm:5.4.1"
@@ -3601,17 +3612,6 @@ __metadata:
   bin:
     js-yaml: bin/js-yaml.mjs
   checksum: 10/6fff9ee00bd59aeb7e1484b4281f5e927b117cbfbf3ffa6c0fef0c58519317eb61527e93c4aa70f417709229bc1eeed63cba773913577a64405975a72fba7180
-  languageName: node
-  linkType: hard
-
-"js-yaml@npm:^5.4.2":
-  version: 5.4.2
-  resolution: "js-yaml@npm:5.4.2"
-  dependencies:
-    argparse: "npm:^2.0.1"
-  bin:
-    js-yaml: bin/js-yaml.mjs
-  checksum: 10/f2461abd1d6268fb226733f0a0e0aa48004bb824116e3dfa75f1a1279001936343b672066dfecdb852ac3ca883452706c383a760aa90430cb68ba395aa2cbc84
   languageName: node
   linkType: hard
 
@@ -4622,7 +4622,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"prettier@npm:^3.10.3":
+"prettier@npm:3.10.3":
   version: 3.10.3
   resolution: "prettier@npm:3.10.3"
   bin:
@@ -5474,6 +5474,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"typescript@npm:6.0.3":
+  version: 6.0.3
+  resolution: "typescript@npm:6.0.3"
+  bin:
+    tsc: bin/tsc
+    tsserver: bin/tsserver
+  checksum: 10/0ef2357a4cffd916b52b683a021cdab0f81eea4e9aa35f2d254581c9a5106da02224e3392e1b0ed42b7a48f80c966e5f52b8e1a27941fa0523c1705a9c2e0330
+  languageName: node
+  linkType: hard
+
 "typescript@npm:^3.9":
   version: 3.9.10
   resolution: "typescript@npm:3.9.10"
@@ -5484,13 +5494,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"typescript@npm:~6.0.3":
+"typescript@patch:typescript@npm%3A6.0.3#optional!builtin<compat/typescript>":
   version: 6.0.3
-  resolution: "typescript@npm:6.0.3"
+  resolution: "typescript@patch:typescript@npm%3A6.0.3#optional!builtin<compat/typescript>::version=6.0.3&hash=5786d5"
   bin:
     tsc: bin/tsc
     tsserver: bin/tsserver
-  checksum: 10/0ef2357a4cffd916b52b683a021cdab0f81eea4e9aa35f2d254581c9a5106da02224e3392e1b0ed42b7a48f80c966e5f52b8e1a27941fa0523c1705a9c2e0330
+  checksum: 10/22b67a18dafedf9b1468b64ca20d9aa02ea61d449b65413d8aa6552aeb63f52ef369e86beb25b6b4c91a803d9726ee5c196f391a9b64201263263410a4223ee6
   languageName: node
   linkType: hard
 
@@ -5501,16 +5511,6 @@ __metadata:
     tsc: bin/tsc
     tsserver: bin/tsserver
   checksum: 10/77024c200e1f80d95185d5a973bcc4b0ecc12a77851390b1382e372195313769373a4b8b1642df4a8d4ae1df5911dcd9bde111cf6755eb4b6091f374e97c6dc5
-  languageName: node
-  linkType: hard
-
-"typescript@patch:typescript@npm%3A~6.0.3#optional!builtin<compat/typescript>":
-  version: 6.0.3
-  resolution: "typescript@patch:typescript@npm%3A6.0.3#optional!builtin<compat/typescript>::version=6.0.3&hash=5786d5"
-  bin:
-    tsc: bin/tsc
-    tsserver: bin/tsserver
-  checksum: 10/22b67a18dafedf9b1468b64ca20d9aa02ea61d449b65413d8aa6552aeb63f52ef369e86beb25b6b4c91a803d9726ee5c196f391a9b64201263263410a4223ee6
   languageName: node
   linkType: hard
 
@@ -5602,7 +5602,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite@npm:^8.4.3":
+"vite@npm:8.4.3":
   version: 8.4.3
   resolution: "vite@npm:8.4.3"
   dependencies:
@@ -5662,7 +5662,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vitest@npm:^5.1.2":
+"vitest@npm:5.1.2":
   version: 5.1.2
   resolution: "vitest@npm:5.1.2"
   dependencies:

@@ -193,7 +193,7 @@ jobs:
       DOCKER_HOST: unix:///tmp/nonexistent-docker.sock
     services:
       dind:
-        image: docker:29.3-dind@sha256:4d90f1f6c400315c2dba96d3ec93c01e64198395cbba04f79d12adce4f737029
+        image: docker:29.10-dind@sha256:2e5afaf0dca61bfd7da2939d4d446772b9fdcd2f9da0d18a4613d4a454dfb30c
         options: >-
           --privileged
           --health-cmd "docker info"
